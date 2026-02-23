@@ -1,0 +1,12 @@
+---
+:id: 387109445
+:submitters:
+- :name: Deborah Adjaho
+  :email: dadjaho1@student.gsu.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2026-02-08 12:07:41.700726000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2026-02-08 04:07:41.700726000 Z
+:status: processed
+:score: 100.0
